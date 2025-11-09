@@ -1,0 +1,16 @@
+<!doctype html><html><head><title>DLQ</title></head><body>
+<h1>DLQ</h1>
+<form method="post" action="/dlq/retry">
+  <table><tr><th>id</th><th>cmd</th><th>attempts</th><th>retry</th></tr>
+  {% for j in jobs %}
+  <tr>
+    <td>{{j.id}}</td>
+    <td>{{j.command}}</td>
+    <td>{{j.attempts}}</td>
+    <td><button name="job_id" value="{{j.id}}">Retry</button></td>
+  </tr>
+  {% endfor %}
+  </table>
+</form>
+<p><a href="/">Back</a></p>
+</body></html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html><head><title>QueueCTL Dashboard</title>
+<style>table{border-collapse:collapse}td,th{padding:6px;border:1px solid #ddd}</style>
+</head><body>
+<h1>QueueCTL Dashboard</h1>
+<h3>Metrics</h3>
+<ul>{% for k,v in metrics.items() %}<li>{{k}}: {{v}}</li>{% endfor %}</ul>
+<h3>Enqueue</h3>
+<form method="post" action="/enqueue">
+  <input name="command" placeholder="command" size="60" required />
+  <input name="priority" placeholder="priority" size="3" />
+  <input name="timeout" placeholder="timeout(s)" size="5" />
+  <button type="submit">Enqueue</button>
+</form>
+<h3>Jobs</h3>
+<table>
+  <tr><th>id</th><th>state</th><th>attempts</th><th>priority</th><th>timeout</th><th>command</th></tr>
+  {% for j in jobs %}
+  <tr><td>{{j.id}}</td><td>{{j.state}}</td><td>{{j.attempts}}</td><td>{{j.priority}}</td><td>{{j.timeout}}</td><td>{{j.command}}</td></tr>
+  {% endfor %}
+</table>
+<p><a href="/dlq">DLQ</a></p>
+</body></html>

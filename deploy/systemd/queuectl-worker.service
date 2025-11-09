@@ -1,0 +1,14 @@
+[Unit]
+Description=QueueCTL Worker Service
+After=network.target
+
+[Service]
+Type=simple
+User=youruser
+WorkingDirectory=/path/to/queuectl_repo
+ExecStart=/path/to/queuectl_repo/.venv/bin/python /path/to/queuectl_repo/queuectl.py worker start 2
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

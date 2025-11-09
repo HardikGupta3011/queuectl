@@ -1,0 +1,17 @@
+# Core CLI & helpers
+rich==13.4.0
+python-dotenv==1.0.0
+
+# Web dashboard (FastAPI + Pydantic v2.x compatible with Python 3.14)
+pydantic==2.12.0
+fastapi==0.119.0
+uvicorn[standard]==0.23.1
+jinja2==3.1.2
+aiofiles==23.1.0
+python-multipart==0.0.6
+
+# CLI support (kept for optional tooling)
+typer[all]==0.10.0
+
+# Testing
+pytest>=8.4.0,<9
