@@ -19,3 +19,5 @@ python queuectl.py worker start 1
 # 5. open dashboard
 python -m uvicorn dashboard:app --host 0.0.0.0 --port 8000 --reload
 # open http://localhost:8000
+
+🎥 **Demo video:** https://aseblr-my.sharepoint.com/:v:/g/personal/bl_en_u4cse22025_bl_students_amrita_edu/EeZ3Qlab_LBOkfwxL9k_cjYBnOJOhq6b0PeWnxkm-kG11g?e=3NgF0L&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
